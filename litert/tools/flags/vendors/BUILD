@@ -60,6 +60,7 @@ cc_library(
         "//litert/tools/flags:flag_types",
         "//litert/tools/flags:options_parser_registry_dynamic_runtime",
         "@com_google_absl//absl/flags:flag",
+        "@com_google_absl//absl/log:absl_check",
         "@com_google_absl//absl/strings:string_view",
     ],
     alwayslink = 1,
